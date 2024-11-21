@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant User
     participant Server
@@ -6,3 +7,4 @@ sequenceDiagram
     Server ->> Database: Query
     Database -->> Server: Response
     Server -->> User: Response
+```
